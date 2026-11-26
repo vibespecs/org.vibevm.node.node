@@ -48,7 +48,7 @@ with the manifest the retired generator rendered:
 
 | Version | Tag | Line |
 | --- | --- | --- |
-| 24.22.3 | `v24.22.3` | current |
+| 24.22.2 | `v24.22.2` | current |
 | 22.23.4 | `v22.23.4` | maintenance |
 
 A concretely published version always wins over the template's rendering of
@@ -63,8 +63,8 @@ them answers `node` at a time and the other waits:
 vibe app alternatives node                 # every installed provider
 vibe app use node org.vibevm.node/node@22.23.4
 node -v                                   # v22.23.4
-vibe app use node org.vibevm.node/node@24.22.3
-node -v                                   # v24.22.3
+vibe app use node org.vibevm.node/node@24.22.2
+node -v                                   # v24.22.2
 ```
 
 Node's own directory goes on PATH whole, not three per-command proxies: the
@@ -157,7 +157,7 @@ any other Linux, so install there with `vibe install -g org.vibevm.node/node
 
 Three of those seven rows are declared `template_optional = true`, because
 upstream has not built them for every release in the window — measured over
-the 406 releases from 12.0.0 to 26.13.0:
+the 406 releases from 12.0.0 to 26.13.1:
 
 | Row | Absent for | First release that has it |
 | --- | --- | --- |
@@ -220,8 +220,8 @@ verified against the digest in `vibe.toml`.
    destination paths; the layout is
 
    ```text
-   <drop>/org.vibevm.node/node/24.22.3/node-v24.22.3-linux-x64.tar.gz
-   <drop>/org.vibevm.node/node/24.22.3/node-v24.22.3-win-x64.zip
+   <drop>/org.vibevm.node/node/24.22.2/node-v24.22.2-linux-x64.tar.gz
+   <drop>/org.vibevm.node/node/24.22.2/node-v24.22.2-win-x64.zip
    …
    ```
 
@@ -305,7 +305,7 @@ publishing another release:
 
 The template's regression gate is in the vibe repository, not here:
 `cargo test -p vibe-template --test node_golden` renders this file at
-`24.22.3` and `22.23.4` and compares it, byte for byte, with the manifests
+`24.22.2` and `22.23.4` and compares it, byte for byte, with the manifests
 the two tags carry (modulo the generator's four header lines and the `size`
 lines), reading upstream's own frozen `index.json` subset and
 `SHASUMS256.txt` documents. `cargo test -p vibe-cli --test cli_template_node`

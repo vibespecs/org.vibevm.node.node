@@ -2,12 +2,12 @@
 name = "node"
 group = "org.vibevm.node"
 kind = "app"
-version = "24.22.3"
+version = "26.13.1"
 epoch = 1
 format = "normal"
 authors = ["Oleg Chirukhin"]
 license = "UPL-1.0"
-description = "Node.js 24.22.3, the official upstream build, as a portable Vibe application putting node, npm and npx on PATH"
+description = "Node.js 26.13.1, the official upstream build, as a portable Vibe application putting node, npm and npx on PATH"
 keywords = ["node", "nodejs", "javascript", "runtime", "npm", "application"]
 homepage = "https://nodejs.org/"
 
@@ -67,7 +67,7 @@ script = "ecosystem/npm-self-upgrade.sh"
 
 [[installer_options]]
 id = "linux-x64"
-name = "Node.js 24.22.3"
+name = "Node.js 26.13.1"
 platform = "linux"
 platform_name = "Linux (glibc)"
 arch = "x86_64"
@@ -76,12 +76,12 @@ path_dirs = ["bin"]
 
 [[installer_options.steps]]
 id = "node"
-title = "Download and unpack the Node.js 24.22.3 runtime"
+title = "Download and unpack the Node.js 26.13.1 runtime"
 kind = "archive"
 format = "tar_gz"
-source = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-x64.tar.gz"
-sha256 = "061ec3e3062115705b56b51fa9cc330ab50d34b6969387d4e4b1a50c6809acc2"
-payload_root = "node-v24.22.3-linux-x64"
+source = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.gz"
+sha256 = "518674de2b621728a5e4486f5fb3b7d2900bb3cc4aa97969edaa463db99f9778"
+payload_root = "node-v26.13.1-linux-x64"
 
 [[installer_options.launchers]]
 id = "node"
@@ -111,7 +111,7 @@ kind = "command"
 
 [[installer_options]]
 id = "linux-arm64"
-name = "Node.js 24.22.3"
+name = "Node.js 26.13.1"
 platform = "linux"
 platform_name = "Linux (glibc)"
 arch = "aarch64"
@@ -120,12 +120,12 @@ path_dirs = ["bin"]
 
 [[installer_options.steps]]
 id = "node"
-title = "Download and unpack the Node.js 24.22.3 runtime"
+title = "Download and unpack the Node.js 26.13.1 runtime"
 kind = "archive"
 format = "tar_gz"
-source = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-arm64.tar.gz"
-sha256 = "261af2af250dfd7e9f25cf151d1b2713a0adf8f10a9ad116c4947f68627affe8"
-payload_root = "node-v24.22.3-linux-arm64"
+source = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-arm64.tar.gz"
+sha256 = "80a330b35415382878df18d41afbd106ea89bfb3be0087d6608e289a14c5cc7d"
+payload_root = "node-v26.13.1-linux-arm64"
 
 [[installer_options.launchers]]
 id = "node"
@@ -155,7 +155,7 @@ kind = "command"
 
 [[installer_options]]
 id = "linux-musl-x64"
-name = "Node.js 24.22.3"
+name = "Node.js 26.13.1"
 platform = "linux-musl"
 platform_name = "Linux (musl: Alpine and others)"
 arch = "x86_64"
@@ -164,12 +164,12 @@ path_dirs = ["bin"]
 
 [[installer_options.steps]]
 id = "node"
-title = "Download and unpack the Node.js 24.22.3 runtime"
+title = "Download and unpack the Node.js 26.13.1 runtime"
 kind = "archive"
 format = "tar_gz"
-source = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-x64-musl.tar.gz"
-sha256 = "5499b663f62c72093715da98f4aea6f83427ad8bab9cf9c75f0924e0e456ce14"
-payload_root = "node-v24.22.3-linux-x64-musl"
+source = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64-musl.tar.gz"
+sha256 = "baa23b6ecd8555804bf7a4e8702f1637203916a10d286d3ee16fce8bf5637b83"
+payload_root = "node-v26.13.1-linux-x64-musl"
 
 [[installer_options.launchers]]
 id = "node"
@@ -199,7 +199,7 @@ kind = "command"
 
 [[installer_options]]
 id = "macos-x64"
-name = "Node.js 24.22.3"
+name = "Node.js 26.13.1"
 platform = "macos"
 platform_name = "macOS"
 arch = "x86_64"
@@ -208,12 +208,12 @@ path_dirs = ["bin"]
 
 [[installer_options.steps]]
 id = "node"
-title = "Download and unpack the Node.js 24.22.3 runtime"
+title = "Download and unpack the Node.js 26.13.1 runtime"
 kind = "archive"
 format = "tar_gz"
-source = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-darwin-x64.tar.gz"
-sha256 = "977614af0504c81045e7fd85596dbca0e5f951b96681516dadafedcca8c447f7"
-payload_root = "node-v24.22.3-darwin-x64"
+source = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-x64.tar.gz"
+sha256 = "82bb96078a24ca50b9c9a38f2379e6be6d87171fcd400fc14c8934b3bce96e2f"
+payload_root = "node-v26.13.1-darwin-x64"
 
 [[installer_options.launchers]]
 id = "node"
@@ -243,7 +243,7 @@ kind = "command"
 
 [[installer_options]]
 id = "macos-arm64"
-name = "Node.js 24.22.3"
+name = "Node.js 26.13.1"
 platform = "macos"
 platform_name = "macOS"
 arch = "aarch64"
@@ -252,12 +252,12 @@ path_dirs = ["bin"]
 
 [[installer_options.steps]]
 id = "node"
-title = "Download and unpack the Node.js 24.22.3 runtime"
+title = "Download and unpack the Node.js 26.13.1 runtime"
 kind = "archive"
 format = "tar_gz"
-source = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-darwin-arm64.tar.gz"
-sha256 = "ff6e17d4874b76d272212b908cc020d6e815fba5a6c7eaaa06add725840307fd"
-payload_root = "node-v24.22.3-darwin-arm64"
+source = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-darwin-arm64.tar.gz"
+sha256 = "aec2514ea1ceb2ba52455e9ec65986f6749a06dd759e5db2a72e6889668c9735"
+payload_root = "node-v26.13.1-darwin-arm64"
 
 [[installer_options.launchers]]
 id = "node"
@@ -287,7 +287,7 @@ kind = "command"
 
 [[installer_options]]
 id = "windows-x64"
-name = "Node.js 24.22.3"
+name = "Node.js 26.13.1"
 platform = "windows"
 platform_name = "Windows"
 arch = "x86_64"
@@ -296,12 +296,12 @@ path_dirs = ["."]
 
 [[installer_options.steps]]
 id = "node"
-title = "Download and unpack the Node.js 24.22.3 runtime"
+title = "Download and unpack the Node.js 26.13.1 runtime"
 kind = "archive"
 format = "zip"
-source = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip"
-sha256 = "e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f"
-payload_root = "node-v24.22.3-win-x64"
+source = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.zip"
+sha256 = "e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7"
+payload_root = "node-v26.13.1-win-x64"
 
 [[installer_options.launchers]]
 id = "node"
@@ -331,7 +331,7 @@ kind = "command"
 
 [[installer_options]]
 id = "windows-arm64"
-name = "Node.js 24.22.3"
+name = "Node.js 26.13.1"
 platform = "windows"
 platform_name = "Windows"
 arch = "aarch64"
@@ -340,12 +340,12 @@ path_dirs = ["."]
 
 [[installer_options.steps]]
 id = "node"
-title = "Download and unpack the Node.js 24.22.3 runtime"
+title = "Download and unpack the Node.js 26.13.1 runtime"
 kind = "archive"
 format = "zip"
-source = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-arm64.zip"
-sha256 = "b3cc74a295b39d4f273271e96f58c06dd2b35757ca12abec64c7d0598b434f14"
-payload_root = "node-v24.22.3-win-arm64"
+source = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-arm64.zip"
+sha256 = "181ebe431b90787113a9e4fc80d38ce86d37888a353a0386de44d2872e48cb97"
+payload_root = "node-v26.13.1-win-arm64"
 
 [[installer_options.launchers]]
 id = "node"
