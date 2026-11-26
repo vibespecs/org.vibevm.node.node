@@ -157,7 +157,7 @@ any other Linux, so install there with `vibe install -g org.vibevm.node/node
 
 Three of those seven rows are declared `template_optional = true`, because
 upstream has not built them for every release in the window — measured over
-the 406 releases from 12.0.0 to 26.13.1:
+the 406 releases from 12.0.0 to 27.0.0-alpha.0.2.0:
 
 | Row | Absent for | First release that has it |
 | --- | --- | --- |
